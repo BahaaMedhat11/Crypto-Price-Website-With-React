@@ -1,16 +1,157 @@
-# React + Vite
+# 🚀 Crypto Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern cryptocurrency tracking application built with React that provides real-time market data, detailed coin information, and interactive price charts powered by the CoinGecko API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Preview
 
-## React Compiler
+### Home Page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Home Page](./preview-1.png)
 
-## Expanding the ESLint configuration
+### Coin Details Page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Coin Details](./preview-2.png)
+
+> Replace the screenshots above with actual screenshots from your project.
+
+---
+
+## 🚀 Live Demo
+
+🔗 **Live Website:**  
+https://your-live-demo-link.com
+
+---
+
+## 📖 Overview
+
+Crypto Tracker allows users to:
+
+- Browse the top cryptocurrencies by market capitalization.
+- Search cryptocurrencies by name or symbol.
+- Sort cryptocurrencies by different metrics.
+- View detailed information about each cryptocurrency.
+- Analyze 7-day price trends using interactive charts.
+- Monitor market cap, trading volume, and supply statistics.
+
+---
+
+## ✨ Features
+
+- 🔍 Search cryptocurrencies by name or symbol
+- 📊 Interactive 7-day price charts
+- 💰 Real-time cryptocurrency prices
+- 📈 24-hour price change tracking
+- 🏆 Market cap ranking
+- 🔄 Multiple sorting options
+- 📱 Responsive design
+- 🎯 Grid and List view modes
+- 📋 Detailed coin statistics
+
+---
+
+## 🛠️ Technologies Used
+
+- React
+- React Router DOM
+- Recharts
+- CoinGecko API
+- JavaScript (ES6+)
+- CSS3
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+│
+├── api/
+│   └── coinGecko.js
+│
+├── components/
+│   └── CryptoCard.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── CoinDetail.jsx
+│
+├── utils/
+│   └── formattor.js
+│
+└── App.jsx
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/crypto-tracker.git
+```
+
+### Navigate to the project
+
+```bash
+cd crypto-tracker
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 API
+
+This project uses the public CoinGecko API.
+
+API Documentation:
+
+https://www.coingecko.com/en/api/documentation
+
+---
+
+## 🎯 Available Sorting Options
+
+- Rank
+- Name
+- Price (Low → High)
+- Price (High → Low)
+- 24h Change
+- Market Cap
+
+---
+
+## 📊 Coin Details Include
+
+- Current Price
+- 24h Price Change
+- Market Cap Rank
+- Market Cap
+- Trading Volume
+- Circulating Supply
+- Total Supply
+- 7-Day Price Chart
+- 24h High & Low Prices
+
+---
+
+## 👨‍💻 Author
+
+**Bahaa Medhat**
+
+- GitHub: https://github.com/BahaaMedhat1
+- LinkedIn: https://www.linkedin.com/in/bahaa-wanas-9797b923a/
