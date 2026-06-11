@@ -8,11 +8,11 @@ A modern cryptocurrency tracking application built with React that provides real
 
 ### Home Page
 
-![Home Page](./preview-1.png)
+![Home Page](./public/preview-1.png)
 
 ### Coin Details Page
 
-![Coin Details](./preview-2.png)
+![Coin Details](./public/preview-2.png)
 
 > Replace the screenshots above with actual screenshots from your project.
 
@@ -21,7 +21,7 @@ A modern cryptocurrency tracking application built with React that provides real
 ## 🚀 Live Demo
 
 🔗 **Live Website:**  
-https://your-live-demo-link.com
+https://crypto-price-website-with-react.vercel.app/
 
 ---
 
