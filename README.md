@@ -21,8 +21,7 @@ A modern cryptocurrency tracking application built with React that provides real
 ## 🚀 Live Demo
 
 🔗 **Live Website:**  
-https://crypto-price-website-with-react.vercel.app/
-
+[Crypto Price Live Demo](https://crypto-price-website-with-react-one.vercel.app/)
 ---
 
 ## 📖 Overview
